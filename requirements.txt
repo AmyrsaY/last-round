@@ -1,0 +1,4 @@
+carla==0.9.15  # must match the CARLA server version
+pygame>=2.1
+numpy
+Pillow

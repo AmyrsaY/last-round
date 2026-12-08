@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Last Round: a drunk-driving simulation game in CARLA"
+type: software
+license: MIT
+repository-code: "https://github.com/AmyrsaY/last-round"
+authors:
+  - family-names: Yannakakis
+    given-names: Amyrsa
+  - family-names: Konstantara
+    given-names: Stella
+  - family-names: Andreadaki
+    given-names: Mariza
+  - family-names: Oungrini
+    given-names: Dimitra
+keywords:
+  - serious games
+  - drink-driving
+  - CARLA
+  - co-design
+preferred-citation:
+  type: conference-paper
+  title: "Last Round: A Drunk-Driving Game Co-Designed with People in Recovery"
+  authors:
+    - family-names: Yannakakis
+      given-names: Amyrsa
+    - family-names: Konstantara
+      given-names: Stella
+    - family-names: Andreadaki
+      given-names: Mariza
+    - family-names: Oungrini
+      given-names: Dimitra
+  conference:
+    name: "11th International GamiFIN Conference (GamiFIN 2027)"
+    city: "Pyhä"
+    country: FI
+  publisher:
+    name: ACM
+  year: 2027
